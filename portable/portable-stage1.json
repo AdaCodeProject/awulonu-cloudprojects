@@ -1,0 +1,14 @@
+{
+"Resources": {
+  "Bucket": {
+    "Type": "AWS::S3::Bucket"
+  },
+  "Instance": {
+    "Type": "AWS::EC2::Instance",
+    "Properties": {
+      "InstanceType": "t3.micro",
+      "ImageId": "ami-0cae6d6fe6048ca2c"
+    }
+  }
+}
+}
